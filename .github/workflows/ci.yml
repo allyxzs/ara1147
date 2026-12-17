@@ -1,0 +1,18 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tests, demo, example, chart
+        run: |
+          chmod +x bin/ara1147
+          cargo test
+          cargo build --release
+          ./bin/ara1147 --version
+          ./bin/ara1147 demo
+          ./bin/ara1147 analyze exemplo/diario.json
+          ./bin/ara1147 grafico /tmp/ara1147-grafico.svg
+          diff assets/grafico.svg /tmp/ara1147-grafico.svg
