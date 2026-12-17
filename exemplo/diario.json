@@ -1,0 +1,52 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-10",
+      "tooth": 36,
+      "symptom": "sensitivity",
+      "intensity": 4
+    },
+    {
+      "date": "2026-12-12",
+      "tooth": 36,
+      "symptom": "sensitivity",
+      "intensity": 5
+    },
+    {
+      "date": "2026-12-14",
+      "tooth": 36,
+      "symptom": "pain",
+      "intensity": 6
+    },
+    {
+      "date": "2026-12-11",
+      "tooth": 11,
+      "symptom": "bleeding",
+      "intensity": 2
+    },
+    {
+      "date": "2026-12-15",
+      "tooth": 11,
+      "symptom": "bleeding",
+      "intensity": 1
+    },
+    {
+      "date": "2026-12-13",
+      "tooth": 46,
+      "symptom": "sensitivity",
+      "intensity": 3
+    },
+    {
+      "date": "2026-12-16",
+      "tooth": 46,
+      "symptom": "sensitivity",
+      "intensity": 2
+    },
+    {
+      "date": "2026-12-17",
+      "tooth": 36,
+      "symptom": "pain",
+      "intensity": 7
+    }
+  ]
+}
